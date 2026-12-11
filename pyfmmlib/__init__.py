@@ -1,7 +1,7 @@
 import numpy as np
 
 import pyfmmlib._internal as _int
-from pyfmmlib._internal import *  # ruff:ignore[undefined-local-with-import-star]
+from pyfmmlib._internal import *  # ruff:ignore[star-import]
 from pyfmmlib.version import (
     VERSION_TEXT as __version__,  # ruff:ignore[unused-import, constant-imported-as-non-constant]
 )
