@@ -72,17 +72,17 @@ extend-select = [
 extend-ignore = [
     "C90",  # McCabe complexity
     "missing-whitespace-around-arithmetic-operator",
-    "multiple-spaces-after-comma",
-    "tab-after-comma",
-    "no-space-after-block-comment",
     "module-import-not-at-top-of-file",
+    "multiple-spaces-after-comma",
+    "no-space-after-block-comment",
     "non-empty-init-module",
-    "pytest-parameter-with-default-argument",
+    "pytest-parameter-with-default-value",
+    "tab-after-comma",
 ]
 
 [tool.ruff.lint.per-file-ignores]
-"test/test_*.py" = ["exec-builtin"]
-"doc/conf.py" = ["exec-builtin", "call-datetime-today"]
+"test/test_*.py" = ["exec"]
+"doc/conf.py" = ["exec", "call-datetime-today"]
 
 [tool.ruff.lint.flake8-quotes]
 inline-quotes = "double"

@@ -230,7 +230,7 @@ def ellipkinc(phi, m):
     return np.sqrt(factor) * np.log(np.tan(np.pi / 4 + phi / 2))
 
 
-def K(x, k):  # ruff:ignore[invalid-function-name]
+def K(x, k):  # ruff:ignore[non-lowercase-function-name]
     """Alternative definition for the incomplete elliptic integral of the first
     kind.
     """
